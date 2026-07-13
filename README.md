@@ -8,8 +8,6 @@
 [![Bedrock](https://img.shields.io/badge/inference-AWS%20Bedrock-orange)]()
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)]()
 
-Capstone for the Python Tech Lead program, wrapped in a production-grade AWS platform layer.
-
 ---
 
 ## The Agent Loop
@@ -111,12 +109,6 @@ Guardrails: AWS Budgets, spot single-AZ, no NAT, semantic cache on fault signatu
 * Bounded agent loop + per-run token budget (runaway-cost protection)
 * Every decision audited to S3, Athena-queryable
 * Hardened pods (non-root, read-only FS, caps dropped)
-
----
-
-## Training-Curriculum Coverage
-
-PitCrew integrates every session of the Python Tech Lead program: functional Python, decorators, OOP composition, metaclasses/ABCs, regex/UDS parsing, threading/asyncio, heapq, SOLID/DI, creational/structural/behavioral patterns, TDD, pytest/mock, linting, wheel packaging, and the LangChain agent capstone. Full mapping in [architecture.md](./architecture.md#14-training-curriculum-coverage).
 
 ---
 

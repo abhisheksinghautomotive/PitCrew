@@ -1,6 +1,6 @@
 # Milestones and Issues
 
-Five milestones, ten weeks — aligned to the Python Tech Lead training curriculum so the capstone builds as you learn. Each issue lists **Required** (deliverable and why) and **How** (concrete steps). Work in order.
+Five milestones — Each issue lists **Required** (deliverable and why) and **How** (concrete steps). Work in order.
 
 ---
 

@@ -29,7 +29,7 @@
 
 ## 1. Overview
 
-PitCrew is an autonomous test-bench orchestration agent, built as the capstone for the Python Tech Lead training program and wrapped in a production-grade AWS platform layer.
+PitCrew is an autonomous test-bench orchestration agent, wrapped in a production-grade AWS platform layer.
 
 The agent ingests automotive diagnostic logs (CAN-bus / UDS) from a simulated test bench, uses an LLM to detect and root-cause faults, decides on an action (reset the bench, re-run the suite, auto-generate a new test, or escalate), executes it against a bench control API, and validates recovery with pytest. Every decision is logged, costed, and observable.
 
@@ -412,35 +412,7 @@ pitcrew/
 
 ---
 
-## 14. Training-Curriculum Coverage
-
-Every session of the Python Tech Lead program has a home in PitCrew.
-
-| Week | Session skill | PitCrew home |
-|---|---|---|
-| 1 | uv, lockfiles | `pyproject.toml` + `uv.lock` |
-| 1 | functional (map/filter/itertools) | log-stream processing pipeline |
-| 2 | decorators/closures | `@telemetry` on tool calls |
-| 2 | OOP composition | `TestBench` composed of `ECU`/`Sensor`/`BusDriver` |
-| 3 | metaclasses/ABCs | `BenchDriver`/`LLMProvider` ABCs; signal-name metaclass |
-| 3 | regex/UDS parsing | `pitcrew.parser` DTC extraction |
-| 4 | threading/multiprocessing | parallel drive-cycle dataset processing |
-| 4 | asyncio | async fault batching to Bedrock |
-| 5 | heapq priority queue | priority command buffer for bench actions |
-| 6 | SOLID/SRP | agent refactored into SRP nodes |
-| 6 | DI | real vs simulated driver; LLM provider swap |
-| 7 | creational patterns | vehicle-config Builder for bench setups |
-| 7 | structural (Adapter) | adapter over legacy serial driver |
-| 8 | behavioral (Observer/Strategy/Command) | diagnostic Observer; Command per bench action |
-| 8 | TDD | decision logic built red-green-refactor |
-| 9 | pytest + mock | validation suite; mocked LLM + hardware |
-| 9 | QA/linting (ty, black, pre-commit) | pre-commit stack + CI |
-| 10 | packaging (wheels) | `pitcrew_lib` shipped as a wheel |
-| 10 | Capstone LangChain agent | the whole platform |
-
----
-
-## 15. Architecture Decision Records
+## 14. Architecture Decision Records
 
 | ADR | Decision | Impact |
 |---|---|---|
